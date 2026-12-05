@@ -1,0 +1,6 @@
+name: CopperToBreeze
+version: 1.0.0
+main: me.copperbreeze.CopperToBreeze
+api-version: "1.21"
+author: you
+description: Craft a Breeze Rod from a Copper Ingot
