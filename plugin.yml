@@ -2,5 +2,16 @@ name: CopperToBreeze
 version: 1.0.0
 main: me.copperbreeze.CopperToBreeze
 api-version: "1.21"
-author: you
-description: Craft a Breeze Rod from a Copper Ingot
+commands:
+  ex:
+    description: Enable or disable xp and enchant commands
+    permission: copperbreeze.use
+  xp:
+    description: Get xp levels
+    permission: copperbreeze.use
+  enchant:
+    description: Enchant held item
+    permission: copperbreeze.use
+permissions:
+  copperbreeze.use:
+    default: true
